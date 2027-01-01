@@ -32,6 +32,10 @@ int main() {
                 std::cout << "恭喜你，猜对了！你一共猜了 " << attempts << " 次。\n";
                 break;
             }
+            if (attempts >= 10) {
+                std::cout << "10 次机会用完了，答案是 " << target << "。\n";
+                break;
+            }
         }
 
         std::cout << "再玩一次？(y/n): ";
